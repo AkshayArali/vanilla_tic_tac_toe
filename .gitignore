@@ -1,0 +1,114 @@
+# ============================
+# Global Python / Django ignores
+# ============================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+*.venv
+
+# Django stuff
+db.sqlite3
+*.log
+*.pot
+*.pyc
+staticfiles/
+media/
+
+# Local settings (if created)
+config/local_settings.py
+
+# ============================
+# Node / React ignores
+# ============================
+
+# Node modules
+frontend/node_modules/
+node_modules/
+
+# Build outputs
+frontend/build/
+build/
+
+# Environment files
+frontend/.env
+.env
+*.env.local
+.env.*.local
+
+# npm/yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================
+# Docker / Compose ignores
+# (only ignore generated output, not config)
+# ============================
+
+# Docker artifacts
+*.pid
+*.tar
+*.lock
+.docker/
+docker-data/
+
+# ============================
+# macOS / system files
+# ============================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear on external disks
+.Spotlight-V100
+.Trashes
+
+# ============================
+# IDE / editor ignores
+# ============================
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+*.iml
+
+# ============================
+# Misc
+# ============================
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+
+# pytest
+.pytest_cache/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Temporary files
+tmp/
+*.tmp
+*.swp
+*.swo
